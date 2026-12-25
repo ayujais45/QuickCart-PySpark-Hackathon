@@ -32,3 +32,17 @@ logs/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Temporary debugging files
+a2_error.txt
+a2_error.txtpython
+spark_error.txt
+parquet_debug_2.txt
+raw_dataset_with_rules.zip
+
+# Temporary test output
+data/parquet_test/
+
+# Backup and debugging scripts
+src/incremental/incremental_processing_backup.py
+src/incremental/parquet_debug.py

@@ -1,0 +1,1001 @@
+product_id,product_name,category,brand,list_price,active_flag
+PROD-00001,Product 1,Beauty,Summit,8370.27,Y
+PROD-00002,Product 2,Books,Vanguard,11834.93,Y
+PROD-00003,Product 3,Books,Kinetix,15944.13,Y
+PROD-00004,Product 4,Sports,Summit,10764.81,Y
+PROD-00005,Product 5,Sports,Kinetix,24057.17,Y
+PROD-00006,Product 6,Beauty,Aura,17665.51,Y
+PROD-00007,Product 7,Books,Summit,131.72,Y
+PROD-00008,Product 8,Home & Kitchen,Vanguard,679.66,Y
+PROD-00009,Product 9,Electronics,Pulse,17288.48,Y
+PROD-00010,Product 10,Home & Kitchen,Vanguard,10374.86,Y
+PROD-00011,Product 11,Sports,Vanguard,21002.83,N
+PROD-00012,Product 12,Apparel,Summit,4408.08,Y
+PROD-00013,Product 13,Sports,Pulse,444.29,Y
+PROD-00014,Product 14,Electronics,Nova,9763.25,N
+PROD-00015,Product 15,Electronics,Apex,18428.0,Y
+PROD-00016,Product 16,Home & Kitchen,Kinetix,24296.02,Y
+PROD-00017,Product 17,Apparel,Pulse,22102.98,Y
+PROD-00018,Product 18,Beauty,Aura,12153.46,Y
+PROD-00019,Product 19,Home & Kitchen,Lumina,20339.15,Y
+PROD-00020,Product 20,Home & Kitchen,Apex,1851.23,Y
+PROD-00021,Product 21,Home & Kitchen,Lumina,14349.58,Y
+PROD-00022,Product 22,Apparel,Summit,23115.03,Y
+PROD-00023,Product 23,Beauty,Summit,9969.99,Y
+PROD-00024,Product 24,Sports,Pulse,24006.51,N
+PROD-00025,Product 25,Electronics,Summit,5595.06,Y
+PROD-00026,Product 26,Apparel,Nova,2730.28,Y
+PROD-00027,Product 27,Electronics,Vanguard,13166.58,Y
+PROD-00028,Product 28,Apparel,Lumina,22690.45,Y
+PROD-00029,Product 29,Books,Vanguard,7850.85,Y
+PROD-00030,Product 30,Beauty,Summit,20023.99,Y
+PROD-00031,Product 31,Home & Kitchen,Lumina,4313.01,Y
+PROD-00032,Product 32,Electronics,Aura,18664.7,N
+PROD-00033,Product 33,Electronics,Vanguard,13969.97,Y
+PROD-00034,Product 34,Home & Kitchen,Kinetix,4457.92,N
+PROD-00035,Product 35,Apparel,Kinetix,17980.37,Y
+PROD-00036,Product 36,Books,Aura,17872.53,Y
+PROD-00037,Product 37,Electronics,Apex,12934.34,N
+PROD-00038,Product 38,Apparel,Pulse,-50.0,Y
+PROD-00039,Product 39,Books,Pulse,3394.12,Y
+PROD-00040,Product 40,Apparel,Nova,23935.65,Y
+PROD-00041,Product 41,Home & Kitchen,Pulse,16429.73,N
+PROD-00042,Product 42,Apparel,Nova,20250.11,Y
+PROD-00043,Product 43,Electronics,Summit,17454.57,Y
+PROD-00044,Product 44,Home & Kitchen,Pulse,20753.89,Y
+PROD-00045,Product 45,Apparel,Summit,4146.02,Y
+PROD-00046,Product 46,Beauty,Pulse,12474.06,Y
+PROD-00047,Product 47,Beauty,Summit,16711.41,Y
+PROD-00048,Product 48,Home & Kitchen,Summit,2674.41,Y
+PROD-00049,Product 49,Apparel,Nova,3833.93,Y
+PROD-00050,Product 50,Home & Kitchen,Pulse,15886.17,Y
+PROD-00051,Product 51,Books,Summit,21730.77,Y
+PROD-00052,Product 52,Home & Kitchen,Aura,16544.36,Y
+PROD-00053,Product 53,Sports,Nova,1001.5,Y
+PROD-00054,Product 54,Beauty,Kinetix,24263.78,Y
+PROD-00055,Product 55,Home & Kitchen,Nova,3573.72,Y
+PROD-00056,Product 56,Electronics,Lumina,5890.8,Y
+PROD-00057,Product 57,Electronics,Summit,24376.69,Y
+PROD-00058,Product 58,Beauty,Vanguard,19298.72,Y
+PROD-00059,Product 59,Home & Kitchen,Nova,23420.76,Y
+PROD-00060,Product 60,Apparel,Lumina,20184.83,Y
+PROD-00061,Product 61,Books,Aura,16328.19,Y
+PROD-00062,Product 62,Beauty,Kinetix,7185.37,Y
+PROD-00063,Product 63,Home & Kitchen,Kinetix,8239.35,Y
+PROD-00064,Product 64,Apparel,Apex,23687.05,Y
+PROD-00065,Product 65,Beauty,Summit,21529.58,Y
+PROD-00066,Product 66,Electronics,Vanguard,9051.31,Y
+PROD-00067,Product 67,Beauty,Lumina,9394.36,Y
+PROD-00068,Product 68,Books,Nova,7512.59,Y
+PROD-00069,Product 69,Electronics,Apex,8220.64,Y
+PROD-00070,Product 70,Apparel,Summit,21530.62,Y
+PROD-00071,Product 71,Sports,Aura,361.62,Y
+PROD-00072,Product 72,Sports,Aura,10957.71,Y
+PROD-00073,Product 73,Apparel,Vanguard,23576.71,Y
+PROD-00074,Product 74,Books,Pulse,13611.65,Y
+PROD-00075,Product 75,Beauty,Lumina,11316.1,Y
+PROD-00076,Product 76,Sports,Kinetix,7878.01,Y
+PROD-00077,Product 77,Sports,Lumina,1940.42,Y
+PROD-00078,Product 78,Apparel,Vanguard,5689.71,Y
+PROD-00079,Product 79,Books,Kinetix,2352.41,Y
+PROD-00080,Product 80,Sports,Pulse,3254.82,N
+PROD-00081,Product 81,Electronics,Lumina,4171.56,N
+PROD-00082,Product 82,Apparel,Kinetix,7620.53,Y
+PROD-00083,Product 83,Beauty,Nova,374.32,Y
+PROD-00084,Product 84,Beauty,Lumina,23758.58,Y
+PROD-00085,Product 85,Apparel,Aura,3183.1,Y
+PROD-00086,Product 86,Sports,Kinetix,9640.41,Y
+PROD-00087,Product 87,Books,Aura,22000.24,Y
+PROD-00088,Product 88,Books,Nova,2753.54,Y
+PROD-00089,Product 89,Books,Lumina,12141.75,Y
+PROD-00090,Product 90,Beauty,Apex,21135.11,Y
+PROD-00091,Product 91,Home & Kitchen,Kinetix,13968.37,Y
+PROD-00092,Product 92,Books,Nova,5337.56,Y
+PROD-00093,Product 93,Sports,Kinetix,18414.19,Y
+PROD-00094,Product 94,Books,Pulse,17065.39,Y
+PROD-00095,Product 95,Beauty,Nova,9118.43,Y
+PROD-00096,Product 96,Apparel,Nova,1252.75,Y
+PROD-00097,Product 97,Beauty,Vanguard,295.83,Y
+PROD-00098,Product 98,Sports,Lumina,20652.28,Y
+PROD-00099,Product 99,Beauty,Kinetix,8106.78,Y
+PROD-00100,Product 100,Home & Kitchen,Summit,3530.47,Y
+PROD-00101,Product 101,Home & Kitchen,Summit,13011.93,Y
+PROD-00102,Product 102,Electronics,Pulse,23028.75,Y
+PROD-00103,Product 103,Beauty,Lumina,311.17,Y
+PROD-00104,Product 104,Sports,Vanguard,1497.97,Y
+PROD-00105,Product 105,Apparel,Lumina,10484.42,Y
+PROD-00106,Product 106,Electronics,Pulse,16931.55,Y
+PROD-00107,Product 107,Sports,Vanguard,11954.9,Y
+PROD-00108,Product 108,Sports,Pulse,22448.96,N
+PROD-00109,Product 109,Books,Summit,1197.71,Y
+PROD-00110,Product 110,Electronics,Summit,8569.51,Y
+PROD-00111,Product 111,Beauty,Kinetix,8848.56,Y
+PROD-00112,Product 112,Home & Kitchen,Apex,8569.17,Y
+PROD-00113,Product 113,Sports,Nova,12243.38,Y
+PROD-00114,Product 114,Beauty,Kinetix,19785.37,Y
+PROD-00115,Product 115,Books,Lumina,8015.28,Y
+PROD-00116,Product 116,Electronics,Nova,18637.63,N
+PROD-00117,Product 117,Beauty,Lumina,3746.99,Y
+PROD-00118,Product 118,Sports,Vanguard,14062.05,Y
+PROD-00119,Product 119,Beauty,Lumina,9439.69,Y
+PROD-00120,Product 120,Books,Lumina,13526.35,Y
+PROD-00121,Product 121,Beauty,Summit,2782.97,Y
+PROD-00122,Product 122,Beauty,Nova,23841.22,Y
+PROD-00123,Product 123,Apparel,Kinetix,22664.73,Y
+PROD-00124,Product 124,Apparel,Apex,20677.27,N
+PROD-00125,Product 125,Electronics,Vanguard,22330.29,Y
+PROD-00126,Product 126,Sports,Summit,3752.53,Y
+PROD-00127,Product 127,Apparel,Apex,12642.67,Y
+PROD-00128,Product 128,Home & Kitchen,Pulse,8015.94,Y
+PROD-00129,Product 129,Sports,Kinetix,22195.91,Y
+PROD-00130,Product 130,Home & Kitchen,Apex,4817.0,Y
+PROD-00131,Product 131,Electronics,Vanguard,5576.64,N
+PROD-00132,Product 132,Home & Kitchen,Apex,17199.19,Y
+PROD-00133,Product 133,Electronics,Summit,2313.6,Y
+PROD-00134,Product 134,Home & Kitchen,Apex,18335.94,N
+PROD-00135,Product 135,Sports,Vanguard,6776.37,Y
+PROD-00136,Product 136,Books,Aura,16557.29,Y
+PROD-00137,Product 137,Sports,Nova,21838.64,Y
+PROD-00138,Product 138,Electronics,Nova,15279.32,Y
+PROD-00139,Product 139,Sports,Kinetix,5395.82,N
+PROD-00140,Product 140,Home & Kitchen,Kinetix,1324.22,Y
+PROD-00141,Product 141,Apparel,Apex,1210.89,Y
+PROD-00142,Product 142,Books,Kinetix,2311.42,Y
+PROD-00143,Product 143,Electronics,Pulse,14537.47,Y
+PROD-00144,Product 144,Home & Kitchen,Nova,8770.62,Y
+PROD-00145,Product 145,Home & Kitchen,Lumina,6153.36,Y
+PROD-00146,Product 146,Electronics,Vanguard,5560.73,Y
+PROD-00147,Product 147,Beauty,Vanguard,23719.68,Y
+PROD-00148,Product 148,Home & Kitchen,Nova,3058.53,Y
+PROD-00149,Product 149,Electronics,Lumina,7689.88,Y
+PROD-00150,Product 150,Home & Kitchen,Vanguard,11839.78,Y
+PROD-00151,Product 151,Beauty,Aura,111.19,Y
+PROD-00152,Product 152,Sports,Nova,23031.73,Y
+PROD-00153,Product 153,Books,Lumina,2567.55,Y
+PROD-00154,Product 154,Beauty,Kinetix,17093.52,Y
+PROD-00155,Product 155,Electronics,Aura,15758.75,Y
+PROD-00156,Product 156,Books,Vanguard,20245.69,Y
+PROD-00157,Product 157,Apparel,Summit,16319.55,Y
+PROD-00158,Product 158,Sports,Pulse,19257.75,Y
+PROD-00159,Product 159,Beauty,Lumina,10589.09,Y
+PROD-00160,Product 160,Electronics,Summit,12268.74,N
+PROD-00161,Product 161,Electronics,Apex,17571.39,Y
+PROD-00162,Product 162,Beauty,Kinetix,14253.83,Y
+PROD-00163,Product 163,Home & Kitchen,Nova,12837.31,Y
+PROD-00164,Product 164,Apparel,Vanguard,5218.4,Y
+PROD-00165,Product 165,Electronics,Pulse,6526.9,Y
+PROD-00166,Product 166,Home & Kitchen,Nova,9026.58,Y
+PROD-00167,Product 167,Electronics,Lumina,331.18,Y
+PROD-00168,Product 168,Apparel,Lumina,10492.35,Y
+PROD-00169,Product 169,Apparel,Nova,168.94,Y
+PROD-00170,Product 170,Electronics,Vanguard,14168.88,Y
+PROD-00171,Product 171,Beauty,Vanguard,17630.32,Y
+PROD-00172,Product 172,Sports,Summit,14097.5,Y
+PROD-00173,Product 173,Beauty,Aura,17368.65,Y
+PROD-00174,Product 174,Apparel,Summit,100.33,Y
+PROD-00175,Product 175,Apparel,Apex,1580.11,N
+PROD-00176,Product 176,Apparel,Aura,17491.71,Y
+PROD-00177,Product 177,Books,Nova,20092.21,Y
+PROD-00178,Product 178,Apparel,Nova,17970.77,Y
+PROD-00179,Product 179,Apparel,Kinetix,16609.0,Y
+PROD-00180,Product 180,Beauty,Nova,17713.83,Y
+PROD-00181,Product 181,Home & Kitchen,Apex,18515.79,Y
+PROD-00182,Product 182,Sports,Pulse,18137.0,Y
+PROD-00183,Product 183,Apparel,Summit,-50.0,Y
+PROD-00184,Product 184,Beauty,Aura,1943.09,Y
+PROD-00185,Product 185,Sports,Nova,1675.46,Y
+PROD-00186,Product 186,Beauty,Kinetix,9091.89,Y
+PROD-00187,Product 187,Books,Pulse,13237.16,Y
+PROD-00188,Product 188,Beauty,Summit,19089.21,N
+PROD-00189,Product 189,Home & Kitchen,Nova,8434.22,Y
+PROD-00190,Product 190,Home & Kitchen,Lumina,6950.42,Y
+PROD-00191,Product 191,Electronics,Vanguard,19558.06,N
+PROD-00192,Product 192,Apparel,Lumina,6308.49,N
+PROD-00193,Product 193,Sports,Pulse,20538.95,Y
+PROD-00194,Product 194,Apparel,Summit,4510.63,Y
+PROD-00195,Product 195,Electronics,Aura,9050.89,N
+PROD-00196,Product 196,Apparel,Apex,10086.78,Y
+PROD-00197,Product 197,Home & Kitchen,Apex,7557.81,Y
+PROD-00198,Product 198,Sports,Pulse,183.59,Y
+PROD-00199,Product 199,Electronics,Nova,5964.18,Y
+PROD-00200,Product 200,Electronics,Aura,8507.57,Y
+PROD-00201,Product 201,Sports,Nova,7909.26,Y
+PROD-00202,Product 202,Electronics,Aura,19660.33,Y
+PROD-00203,Product 203,Home & Kitchen,Nova,1279.46,Y
+PROD-00204,Product 204,Sports,Nova,9784.82,Y
+PROD-00205,Product 205,Books,Vanguard,1034.13,Y
+PROD-00206,Product 206,Electronics,Aura,23273.12,Y
+PROD-00207,Product 207,Sports,Pulse,19776.21,Y
+PROD-00208,Product 208,Electronics,Vanguard,24555.82,Y
+PROD-00209,Product 209,Apparel,Vanguard,22763.0,Y
+PROD-00210,Product 210,Electronics,Vanguard,7963.74,Y
+PROD-00211,Product 211,Books,Pulse,17320.43,Y
+PROD-00212,Product 212,Sports,Kinetix,7733.2,N
+PROD-00213,Product 213,Books,Aura,22216.46,Y
+PROD-00214,Product 214,Electronics,Pulse,10327.75,Y
+PROD-00215,Product 215,Home & Kitchen,Summit,9459.6,Y
+PROD-00216,Product 216,Electronics,Aura,22860.31,Y
+PROD-00217,Product 217,Home & Kitchen,Lumina,20934.83,Y
+PROD-00218,Product 218,Apparel,Aura,24163.7,Y
+PROD-00219,Product 219,Sports,Nova,1755.55,Y
+PROD-00220,Product 220,Sports,Aura,6159.14,Y
+PROD-00221,Product 221,Sports,Kinetix,7591.36,Y
+PROD-00222,Product 222,Apparel,Nova,10666.37,Y
+PROD-00223,Product 223,Electronics,Nova,11880.94,Y
+PROD-00224,Product 224,Electronics,Aura,7357.66,Y
+PROD-00225,Product 225,Beauty,Lumina,19782.22,Y
+PROD-00226,Product 226,Beauty,Vanguard,5658.78,Y
+PROD-00227,Product 227,Apparel,Aura,17443.28,Y
+PROD-00228,Product 228,Beauty,Summit,21309.03,Y
+PROD-00229,Product 229,Books,Summit,15132.09,Y
+PROD-00230,Product 230,Apparel,Nova,8918.56,Y
+PROD-00231,Product 231,Apparel,Pulse,4778.49,Y
+PROD-00232,Product 232,Apparel,Lumina,3445.22,Y
+PROD-00233,Product 233,Sports,Lumina,18629.95,N
+PROD-00234,Product 234,Apparel,Kinetix,11781.39,Y
+PROD-00235,Product 235,Apparel,Apex,1253.36,Y
+PROD-00236,Product 236,Sports,Pulse,24597.6,Y
+PROD-00237,Product 237,Apparel,Apex,16815.45,Y
+PROD-00238,Product 238,Apparel,Vanguard,21120.15,N
+PROD-00239,Product 239,Sports,Kinetix,11010.9,N
+PROD-00240,Product 240,Beauty,Pulse,23890.42,Y
+PROD-00241,Product 241,Books,Nova,5068.17,Y
+PROD-00242,Product 242,Sports,Summit,4709.89,Y
+PROD-00243,Product 243,Beauty,Kinetix,22269.33,Y
+PROD-00244,Product 244,Books,Summit,22303.75,Y
+PROD-00245,Product 245,Sports,Kinetix,12525.59,N
+PROD-00246,Product 246,Electronics,Summit,3232.08,Y
+PROD-00247,Product 247,Electronics,Summit,7699.89,Y
+PROD-00248,Product 248,Beauty,Lumina,18878.39,Y
+PROD-00249,Product 249,Electronics,Vanguard,21165.2,Y
+PROD-00250,Product 250,Sports,Pulse,8756.6,Y
+PROD-00251,Product 251,Home & Kitchen,Aura,1624.72,Y
+PROD-00252,Product 252,Sports,Summit,16676.59,Y
+PROD-00253,Product 253,Books,Pulse,18513.48,N
+PROD-00254,Product 254,Electronics,Pulse,10657.97,Y
+PROD-00255,Product 255,Home & Kitchen,Nova,14619.13,Y
+PROD-00256,Product 256,Sports,Summit,24685.55,Y
+PROD-00257,Product 257,Beauty,Apex,6200.47,Y
+PROD-00258,Product 258,Sports,Pulse,14367.14,Y
+PROD-00259,Product 259,Beauty,Pulse,15312.91,Y
+PROD-00260,Product 260,Beauty,Kinetix,13772.77,Y
+PROD-00261,Product 261,Beauty,Pulse,21741.33,Y
+PROD-00262,Product 262,Books,Apex,15164.69,Y
+PROD-00263,Product 263,Home & Kitchen,Aura,12746.46,Y
+PROD-00264,Product 264,Books,Nova,3163.07,Y
+PROD-00265,Product 265,Sports,Pulse,17609.91,Y
+PROD-00266,Product 266,Home & Kitchen,Vanguard,3389.47,Y
+PROD-00267,Product 267,Sports,Nova,761.59,N
+PROD-00268,Product 268,Sports,Lumina,12264.43,Y
+PROD-00269,Product 269,Apparel,Vanguard,14353.89,Y
+PROD-00270,Product 270,Beauty,Aura,24976.45,Y
+PROD-00271,Product 271,Beauty,Kinetix,17836.94,Y
+PROD-00272,Product 272,Books,Vanguard,21229.9,Y
+PROD-00273,Product 273,Apparel,Lumina,8725.06,Y
+PROD-00274,Product 274,Apparel,Pulse,12771.98,Y
+PROD-00275,Product 275,Beauty,Lumina,24359.3,Y
+PROD-00276,Product 276,Electronics,Pulse,10492.97,Y
+PROD-00277,Product 277,Home & Kitchen,Apex,20201.53,Y
+PROD-00278,Product 278,Books,Kinetix,13197.13,Y
+PROD-00279,Product 279,Apparel,Kinetix,5676.65,Y
+PROD-00280,Product 280,Beauty,Lumina,14552.42,Y
+PROD-00281,Product 281,Books,Apex,5529.74,Y
+PROD-00282,Product 282,Electronics,Kinetix,175.37,Y
+PROD-00283,Product 283,Apparel,Vanguard,5973.81,Y
+PROD-00284,Product 284,Home & Kitchen,Kinetix,4909.28,Y
+PROD-00285,Product 285,Apparel,Lumina,9335.94,Y
+PROD-00286,Product 286,Beauty,Nova,22226.06,Y
+PROD-00287,Product 287,Home & Kitchen,Vanguard,9757.54,Y
+PROD-00288,Product 288,Books,Vanguard,21145.17,Y
+PROD-00289,Product 289,Books,Vanguard,13934.76,Y
+PROD-00290,Product 290,Apparel,Aura,289.61,Y
+PROD-00291,Product 291,Books,Pulse,4799.54,Y
+PROD-00292,Product 292,Home & Kitchen,Summit,23288.82,Y
+PROD-00293,Product 293,Electronics,Summit,15143.92,Y
+PROD-00294,Product 294,Home & Kitchen,Nova,23245.72,Y
+PROD-00295,Product 295,Books,Apex,7821.99,Y
+PROD-00296,Product 296,Electronics,Summit,17942.4,Y
+PROD-00297,Product 297,Sports,Nova,19323.43,Y
+PROD-00298,Product 298,Books,Nova,24394.92,N
+PROD-00299,Product 299,Apparel,Aura,552.59,Y
+PROD-00300,Product 300,Books,Vanguard,23810.71,N
+PROD-00301,Product 301,Apparel,Nova,9850.6,Y
+PROD-00302,Product 302,Books,Vanguard,20966.01,Y
+PROD-00303,Product 303,Electronics,Aura,13663.35,Y
+PROD-00304,Product 304,Books,Kinetix,14159.77,Y
+PROD-00305,Product 305,Electronics,Lumina,9048.51,N
+PROD-00306,Product 306,Electronics,Summit,20728.97,Y
+PROD-00307,Product 307,Apparel,Lumina,6673.94,Y
+PROD-00308,Product 308,Apparel,Aura,12356.81,Y
+PROD-00309,Product 309,Home & Kitchen,Pulse,14048.35,Y
+PROD-00310,Product 310,Electronics,Kinetix,18588.78,Y
+PROD-00311,Product 311,Apparel,Vanguard,11843.72,Y
+PROD-00312,Product 312,Electronics,Kinetix,17039.04,Y
+PROD-00313,Product 313,Beauty,Lumina,12183.82,N
+PROD-00314,Product 314,Sports,Pulse,16517.08,Y
+PROD-00315,Product 315,Apparel,Summit,16886.17,N
+PROD-00316,Product 316,Electronics,Kinetix,17765.09,N
+PROD-00317,Product 317,Beauty,Kinetix,20600.16,Y
+PROD-00318,Product 318,Sports,Nova,13563.99,Y
+PROD-00319,Product 319,Beauty,Lumina,4912.63,Y
+PROD-00320,Product 320,Apparel,Aura,17023.06,Y
+PROD-00321,Product 321,Home & Kitchen,Apex,2020.24,N
+PROD-00322,Product 322,Electronics,Apex,5551.98,N
+PROD-00323,Product 323,Home & Kitchen,Summit,19824.72,N
+PROD-00324,Product 324,Electronics,Pulse,10933.25,Y
+PROD-00325,Product 325,Electronics,Apex,12501.3,Y
+PROD-00326,Product 326,Books,Aura,24686.18,Y
+PROD-00327,Product 327,Beauty,Aura,5955.79,N
+PROD-00328,Product 328,Books,Apex,586.86,Y
+PROD-00329,Product 329,Sports,Vanguard,2873.18,Y
+PROD-00330,Product 330,Sports,Pulse,6188.1,Y
+PROD-00331,Product 331,Beauty,Kinetix,18175.41,Y
+PROD-00332,Product 332,Electronics,Summit,19417.97,Y
+PROD-00333,Product 333,Apparel,Apex,14180.67,Y
+PROD-00334,Product 334,Books,Aura,6450.66,Y
+PROD-00335,Product 335,Sports,Lumina,13091.37,Y
+PROD-00336,Product 336,Sports,Apex,472.44,Y
+PROD-00337,Product 337,Sports,Lumina,17076.84,Y
+PROD-00338,Product 338,Apparel,Apex,15396.01,Y
+PROD-00339,Product 339,Home & Kitchen,Aura,642.73,Y
+PROD-00340,Product 340,Electronics,Vanguard,20443.59,Y
+PROD-00341,Product 341,Apparel,Summit,19109.32,Y
+PROD-00342,Product 342,Electronics,Kinetix,7774.77,Y
+PROD-00343,Product 343,Beauty,Kinetix,15920.88,Y
+PROD-00344,Product 344,Electronics,Kinetix,15077.17,Y
+PROD-00345,Product 345,Home & Kitchen,Kinetix,3665.19,Y
+PROD-00346,Product 346,Beauty,Vanguard,4912.16,Y
+PROD-00347,Product 347,Beauty,Pulse,17111.83,Y
+PROD-00348,Product 348,Home & Kitchen,Summit,23345.44,Y
+PROD-00349,Product 349,Home & Kitchen,Nova,14449.48,Y
+PROD-00350,Product 350,Books,Aura,14238.55,Y
+PROD-00351,Product 351,Sports,Aura,16202.37,Y
+PROD-00352,Product 352,Sports,Lumina,11070.4,Y
+PROD-00353,Product 353,Books,Apex,1448.88,Y
+PROD-00354,Product 354,Home & Kitchen,Apex,9972.95,Y
+PROD-00355,Product 355,Home & Kitchen,Apex,22516.28,Y
+PROD-00356,Product 356,Books,Aura,20143.18,Y
+PROD-00357,Product 357,Beauty,Aura,23192.85,Y
+PROD-00358,Product 358,Electronics,Aura,3905.51,Y
+PROD-00359,Product 359,Sports,Nova,12698.35,Y
+PROD-00360,Product 360,Home & Kitchen,Vanguard,14659.73,Y
+PROD-00361,Product 361,Electronics,Pulse,5327.15,N
+PROD-00362,Product 362,Electronics,Apex,5104.16,Y
+PROD-00363,Product 363,Home & Kitchen,Kinetix,19572.62,Y
+PROD-00364,Product 364,Apparel,Apex,16829.11,Y
+PROD-00365,Product 365,Electronics,Summit,16214.97,Y
+PROD-00366,Product 366,Apparel,Pulse,6747.99,Y
+PROD-00367,Product 367,Beauty,Lumina,12718.56,Y
+PROD-00368,Product 368,Sports,Summit,674.44,Y
+PROD-00369,Product 369,Apparel,Pulse,3335.66,N
+PROD-00370,Product 370,Sports,Summit,13004.45,N
+PROD-00371,Product 371,Home & Kitchen,Apex,7810.84,Y
+PROD-00372,Product 372,Sports,Nova,24145.18,N
+PROD-00373,Product 373,Apparel,Pulse,11839.97,N
+PROD-00374,Product 374,Electronics,Kinetix,2180.75,Y
+PROD-00375,Product 375,Apparel,Kinetix,544.27,Y
+PROD-00376,Product 376,Beauty,Pulse,18158.92,Y
+PROD-00377,Product 377,Books,Vanguard,4370.52,Y
+PROD-00378,Product 378,Electronics,Lumina,4776.53,Y
+PROD-00379,Product 379,Beauty,Aura,10652.8,Y
+PROD-00380,Product 380,Sports,Apex,6675.11,Y
+PROD-00381,Product 381,Books,Nova,15452.77,Y
+PROD-00382,Product 382,Sports,Kinetix,12193.74,Y
+PROD-00383,Product 383,Apparel,Lumina,2875.12,Y
+PROD-00384,Product 384,Books,Lumina,19640.05,N
+PROD-00385,Product 385,Beauty,Apex,10703.89,N
+PROD-00386,Product 386,Home & Kitchen,Kinetix,15309.77,Y
+PROD-00387,Product 387,Electronics,Apex,198.16,Y
+PROD-00388,Product 388,Sports,Kinetix,15697.36,Y
+PROD-00389,Product 389,Sports,Lumina,7142.96,Y
+PROD-00390,Product 390,Sports,Vanguard,12409.83,N
+PROD-00391,Product 391,Books,Nova,7513.24,Y
+PROD-00392,Product 392,Electronics,Summit,24906.89,Y
+PROD-00393,Product 393,Electronics,Apex,5847.97,Y
+PROD-00394,Product 394,Sports,Aura,22830.2,Y
+PROD-00395,Product 395,Beauty,Vanguard,22957.37,Y
+PROD-00396,Product 396,Electronics,Pulse,10582.92,Y
+PROD-00397,Product 397,Books,Kinetix,-50.0,Y
+PROD-00398,Product 398,Books,Lumina,9587.79,Y
+PROD-00399,Product 399,Home & Kitchen,Pulse,24734.54,Y
+PROD-00400,Product 400,Books,Vanguard,15508.03,Y
+PROD-00401,Product 401,Beauty,Kinetix,13665.03,Y
+PROD-00402,Product 402,Sports,Pulse,994.36,Y
+PROD-00403,Product 403,Electronics,Nova,21211.29,Y
+PROD-00404,Product 404,Home & Kitchen,Lumina,2186.76,Y
+PROD-00405,Product 405,Beauty,Lumina,1269.61,Y
+PROD-00406,Product 406,Apparel,Vanguard,6943.97,Y
+PROD-00407,Product 407,Beauty,Nova,11947.14,Y
+PROD-00408,Product 408,Home & Kitchen,Nova,22392.7,Y
+PROD-00409,Product 409,Books,Aura,19772.96,Y
+PROD-00410,Product 410,Apparel,Vanguard,5021.04,Y
+PROD-00411,Product 411,Beauty,Aura,9364.78,Y
+PROD-00412,Product 412,Books,Kinetix,19527.98,Y
+PROD-00413,Product 413,Books,Apex,13224.6,Y
+PROD-00414,Product 414,Home & Kitchen,Kinetix,4444.85,Y
+PROD-00415,Product 415,Electronics,Apex,9961.77,Y
+PROD-00416,Product 416,Sports,Apex,15685.8,Y
+PROD-00417,Product 417,Apparel,Summit,24333.32,Y
+PROD-00418,Product 418,Apparel,Aura,16579.12,Y
+PROD-00419,Product 419,Sports,Lumina,503.26,Y
+PROD-00420,Product 420,Apparel,Aura,17654.71,Y
+PROD-00421,Product 421,Sports,Pulse,6346.53,Y
+PROD-00422,Product 422,Home & Kitchen,Summit,21567.76,Y
+PROD-00423,Product 423,Sports,Kinetix,9658.86,Y
+PROD-00424,Product 424,Electronics,Summit,5070.41,Y
+PROD-00425,Product 425,Sports,Vanguard,11751.88,Y
+PROD-00426,Product 426,Apparel,Lumina,6454.43,Y
+PROD-00427,Product 427,Beauty,Vanguard,5971.96,Y
+PROD-00428,Product 428,Home & Kitchen,Vanguard,14374.22,Y
+PROD-00429,Product 429,Electronics,Vanguard,19206.92,Y
+PROD-00430,Product 430,Home & Kitchen,Vanguard,20890.36,Y
+PROD-00431,Product 431,Electronics,Nova,10001.98,Y
+PROD-00432,Product 432,Apparel,Aura,1763.41,Y
+PROD-00433,Product 433,Sports,Summit,12150.98,Y
+PROD-00434,Product 434,Books,Pulse,10901.16,Y
+PROD-00435,Product 435,Sports,Lumina,5004.78,N
+PROD-00436,Product 436,Beauty,Pulse,22414.01,Y
+PROD-00437,Product 437,Home & Kitchen,Pulse,24356.29,Y
+PROD-00438,Product 438,Books,Apex,1388.5,Y
+PROD-00439,Product 439,Electronics,Lumina,19914.08,Y
+PROD-00440,Product 440,Apparel,Nova,16178.34,Y
+PROD-00441,Product 441,Sports,Nova,6609.76,Y
+PROD-00442,Product 442,Electronics,Lumina,15915.39,Y
+PROD-00443,Product 443,Home & Kitchen,Aura,3303.22,Y
+PROD-00444,Product 444,Electronics,Apex,1828.22,Y
+PROD-00445,Product 445,Beauty,Pulse,24837.88,N
+PROD-00446,Product 446,Books,Aura,15945.61,Y
+PROD-00447,Product 447,Books,Apex,6405.24,Y
+PROD-00448,Product 448,Sports,Kinetix,11305.85,Y
+PROD-00449,Product 449,Apparel,Summit,23757.2,Y
+PROD-00450,Product 450,Electronics,Apex,-50.0,Y
+PROD-00451,Product 451,Home & Kitchen,Aura,22521.07,Y
+PROD-00452,Product 452,Apparel,Nova,21733.35,N
+PROD-00453,Product 453,Apparel,Summit,8669.49,Y
+PROD-00454,Product 454,Apparel,Pulse,17430.62,Y
+PROD-00455,Product 455,Sports,Nova,16546.41,Y
+PROD-00456,Product 456,Apparel,Aura,19303.18,Y
+PROD-00457,Product 457,Electronics,Pulse,9211.64,Y
+PROD-00458,Product 458,Beauty,Vanguard,1400.69,Y
+PROD-00459,Product 459,Electronics,Lumina,4358.88,Y
+PROD-00460,Product 460,Apparel,Summit,15452.19,N
+PROD-00461,Product 461,Home & Kitchen,Pulse,19399.99,Y
+PROD-00462,Product 462,Electronics,Nova,18925.61,Y
+PROD-00463,Product 463,Beauty,Aura,14633.67,Y
+PROD-00464,Product 464,Home & Kitchen,Apex,2210.48,Y
+PROD-00465,Product 465,Sports,Lumina,530.49,Y
+PROD-00466,Product 466,Electronics,Apex,19575.33,Y
+PROD-00467,Product 467,Books,Summit,13779.47,Y
+PROD-00468,Product 468,Electronics,Vanguard,19589.53,Y
+PROD-00469,Product 469,Apparel,Summit,4153.43,Y
+PROD-00470,Product 470,Home & Kitchen,Vanguard,10244.84,Y
+PROD-00471,Product 471,Beauty,Apex,22987.32,Y
+PROD-00472,Product 472,Apparel,Lumina,4372.79,Y
+PROD-00473,Product 473,Sports,Kinetix,1632.02,Y
+PROD-00474,Product 474,Electronics,Apex,16371.34,Y
+PROD-00475,Product 475,Apparel,Apex,14903.95,Y
+PROD-00476,Product 476,Books,Aura,23805.56,Y
+PROD-00477,Product 477,Home & Kitchen,Lumina,22671.06,Y
+PROD-00478,Product 478,Books,Aura,18760.82,Y
+PROD-00479,Product 479,Sports,Apex,577.02,N
+PROD-00480,Product 480,Electronics,Summit,12061.64,Y
+PROD-00481,Product 481,Sports,Pulse,22412.94,Y
+PROD-00482,Product 482,Beauty,Summit,10897.91,Y
+PROD-00483,Product 483,Sports,Vanguard,24057.43,Y
+PROD-00484,Product 484,Apparel,Apex,16346.95,Y
+PROD-00485,Product 485,Home & Kitchen,Apex,2825.48,Y
+PROD-00486,Product 486,Beauty,Summit,12780.87,Y
+PROD-00487,Product 487,Sports,Summit,17420.87,Y
+PROD-00488,Product 488,Beauty,Vanguard,1727.69,Y
+PROD-00489,Product 489,Beauty,Apex,8681.77,Y
+PROD-00490,Product 490,Home & Kitchen,Kinetix,17955.32,Y
+PROD-00491,Product 491,Electronics,Nova,4011.08,Y
+PROD-00492,Product 492,Apparel,Nova,8773.66,N
+PROD-00493,Product 493,Apparel,Pulse,17278.77,Y
+PROD-00494,Product 494,Beauty,Summit,19410.97,Y
+PROD-00495,Product 495,Apparel,Lumina,13010.94,Y
+PROD-00496,Product 496,Home & Kitchen,Summit,23925.75,Y
+PROD-00497,Product 497,Beauty,Lumina,23140.74,Y
+PROD-00498,Product 498,Electronics,Summit,11888.58,Y
+PROD-00499,Product 499,Books,Kinetix,4090.83,Y
+PROD-00500,Product 500,Books,Nova,19346.0,Y
+PROD-00501,Product 501,Beauty,Apex,6154.18,Y
+PROD-00502,Product 502,Home & Kitchen,Summit,21086.25,Y
+PROD-00503,Product 503,Books,Lumina,14719.89,Y
+PROD-00504,Product 504,Beauty,Summit,9912.92,Y
+PROD-00505,Product 505,Beauty,Vanguard,13953.95,Y
+PROD-00506,Product 506,Sports,Pulse,13366.94,Y
+PROD-00507,Product 507,Sports,Apex,23125.85,Y
+PROD-00508,Product 508,Beauty,Vanguard,5437.64,Y
+PROD-00509,Product 509,Beauty,Summit,23211.15,Y
+PROD-00510,Product 510,Sports,Nova,880.39,Y
+PROD-00511,Product 511,Apparel,Pulse,19253.16,N
+PROD-00512,Product 512,Books,Vanguard,22999.74,Y
+PROD-00513,Product 513,Apparel,Pulse,9911.9,Y
+PROD-00514,Product 514,Books,Kinetix,1919.37,Y
+PROD-00515,Product 515,Home & Kitchen,Lumina,20136.22,Y
+PROD-00516,Product 516,Beauty,Pulse,21087.33,Y
+PROD-00517,Product 517,Books,Kinetix,8472.81,Y
+PROD-00518,Product 518,Beauty,Summit,13012.97,Y
+PROD-00519,Product 519,Sports,Lumina,20255.78,Y
+PROD-00520,Product 520,Beauty,Summit,4881.87,N
+PROD-00521,Product 521,Apparel,Aura,15761.5,Y
+PROD-00522,Product 522,Sports,Summit,10822.7,Y
+PROD-00523,Product 523,Apparel,Vanguard,4442.95,Y
+PROD-00524,Product 524,Books,Summit,20802.86,Y
+PROD-00525,Product 525,Home & Kitchen,Summit,8184.55,N
+PROD-00526,Product 526,Apparel,Aura,23367.21,Y
+PROD-00527,Product 527,Beauty,Apex,14266.45,Y
+PROD-00528,Product 528,Beauty,Aura,12911.3,N
+PROD-00529,Product 529,Books,Summit,10640.32,Y
+PROD-00530,Product 530,Electronics,Nova,10076.71,Y
+PROD-00531,Product 531,Apparel,Kinetix,20467.36,Y
+PROD-00532,Product 532,Apparel,Kinetix,16969.77,Y
+PROD-00533,Product 533,Beauty,Aura,19364.88,Y
+PROD-00534,Product 534,Home & Kitchen,Lumina,10585.0,N
+PROD-00535,Product 535,Electronics,Kinetix,6609.79,Y
+PROD-00536,Product 536,Books,Pulse,2262.94,Y
+PROD-00537,Product 537,Beauty,Lumina,19438.73,Y
+PROD-00538,Product 538,Books,Lumina,10440.38,Y
+PROD-00539,Product 539,Home & Kitchen,Apex,12779.67,Y
+PROD-00540,Product 540,Apparel,Lumina,11786.65,Y
+PROD-00541,Product 541,Beauty,Apex,10835.33,Y
+PROD-00542,Product 542,Electronics,Pulse,17129.1,Y
+PROD-00543,Product 543,Beauty,Lumina,15257.48,Y
+PROD-00544,Product 544,Apparel,Summit,24304.14,Y
+PROD-00545,Product 545,Electronics,Vanguard,3558.71,Y
+PROD-00546,Product 546,Home & Kitchen,Summit,14380.63,Y
+PROD-00547,Product 547,Electronics,Nova,1674.68,Y
+PROD-00548,Product 548,Electronics,Nova,20217.17,Y
+PROD-00549,Product 549,Apparel,Lumina,15446.15,Y
+PROD-00550,Product 550,Sports,Apex,10766.63,Y
+PROD-00551,Product 551,Sports,Lumina,20075.67,Y
+PROD-00552,Product 552,Apparel,Pulse,11429.56,Y
+PROD-00553,Product 553,Books,Apex,5771.87,N
+PROD-00554,Product 554,Home & Kitchen,Kinetix,11865.27,Y
+PROD-00555,Product 555,Home & Kitchen,Apex,1863.71,Y
+PROD-00556,Product 556,Home & Kitchen,Vanguard,22456.74,Y
+PROD-00557,Product 557,Beauty,Nova,18300.86,Y
+PROD-00558,Product 558,Books,Kinetix,19031.86,N
+PROD-00559,Product 559,Books,Pulse,21874.88,N
+PROD-00560,Product 560,Beauty,Summit,19810.16,Y
+PROD-00561,Product 561,Books,Apex,10853.13,Y
+PROD-00562,Product 562,Electronics,Summit,3054.05,Y
+PROD-00563,Product 563,Apparel,Summit,9396.78,Y
+PROD-00564,Product 564,Home & Kitchen,Vanguard,23358.71,N
+PROD-00565,Product 565,Electronics,Lumina,23732.35,Y
+PROD-00566,Product 566,Sports,Pulse,19219.98,Y
+PROD-00567,Product 567,Home & Kitchen,Summit,5190.32,Y
+PROD-00568,Product 568,Electronics,Nova,4941.8,Y
+PROD-00569,Product 569,Home & Kitchen,Lumina,22006.31,Y
+PROD-00570,Product 570,Sports,Nova,3633.71,Y
+PROD-00571,Product 571,Beauty,Summit,14645.02,Y
+PROD-00572,Product 572,Beauty,Apex,9518.47,Y
+PROD-00573,Product 573,Beauty,Apex,7620.07,Y
+PROD-00574,Product 574,Books,Nova,16966.81,Y
+PROD-00575,Product 575,Beauty,Lumina,23993.27,Y
+PROD-00576,Product 576,Beauty,Nova,19463.08,N
+PROD-00577,Product 577,Books,Lumina,12205.45,Y
+PROD-00578,Product 578,Home & Kitchen,Aura,11073.72,Y
+PROD-00579,Product 579,Beauty,Apex,22700.84,Y
+PROD-00580,Product 580,Home & Kitchen,Pulse,14494.87,Y
+PROD-00581,Product 581,Electronics,Pulse,12466.31,N
+PROD-00582,Product 582,Electronics,Vanguard,17102.61,Y
+PROD-00583,Product 583,Books,Aura,6005.13,Y
+PROD-00584,Product 584,Electronics,Kinetix,1687.01,Y
+PROD-00585,Product 585,Electronics,Lumina,21392.27,Y
+PROD-00586,Product 586,Apparel,Aura,15220.82,Y
+PROD-00587,Product 587,Books,Lumina,4205.44,Y
+PROD-00588,Product 588,Home & Kitchen,Lumina,7521.39,Y
+PROD-00589,Product 589,Books,Apex,24749.34,N
+PROD-00590,Product 590,Books,Summit,15897.15,Y
+PROD-00591,Product 591,Beauty,Kinetix,15939.19,Y
+PROD-00592,Product 592,Apparel,Apex,1896.88,Y
+PROD-00593,Product 593,Home & Kitchen,Aura,24227.89,Y
+PROD-00594,Product 594,Books,Lumina,22330.29,Y
+PROD-00595,Product 595,Apparel,Vanguard,13739.78,Y
+PROD-00596,Product 596,Apparel,Kinetix,7803.78,Y
+PROD-00597,Product 597,Electronics,Lumina,17481.58,Y
+PROD-00598,Product 598,Apparel,Summit,20851.02,Y
+PROD-00599,Product 599,Apparel,Summit,19674.42,Y
+PROD-00600,Product 600,Apparel,Aura,24428.48,Y
+PROD-00601,Product 601,Apparel,Pulse,15957.7,Y
+PROD-00602,Product 602,Sports,Pulse,8098.51,N
+PROD-00603,Product 603,Sports,Aura,12498.4,Y
+PROD-00604,Product 604,Books,Pulse,20426.3,Y
+PROD-00605,Product 605,Electronics,Kinetix,6707.03,Y
+PROD-00606,Product 606,Sports,Kinetix,5862.07,Y
+PROD-00607,Product 607,Electronics,Vanguard,18148.38,Y
+PROD-00608,Product 608,Electronics,Aura,11166.24,Y
+PROD-00609,Product 609,Books,Nova,20432.6,Y
+PROD-00610,Product 610,Home & Kitchen,Nova,-50.0,Y
+PROD-00611,Product 611,Apparel,Vanguard,8458.84,Y
+PROD-00612,Product 612,Beauty,Apex,6775.69,Y
+PROD-00613,Product 613,Electronics,Kinetix,17476.92,Y
+PROD-00614,Product 614,Electronics,Nova,19007.3,Y
+PROD-00615,Product 615,Books,Vanguard,11454.47,N
+PROD-00616,Product 616,Home & Kitchen,Vanguard,12002.93,Y
+PROD-00617,Product 617,Sports,Nova,3387.59,N
+PROD-00618,Product 618,Electronics,Vanguard,17575.52,Y
+PROD-00619,Product 619,Home & Kitchen,Summit,24808.71,Y
+PROD-00620,Product 620,Electronics,Lumina,19470.25,Y
+PROD-00621,Product 621,Electronics,Nova,5655.5,Y
+PROD-00622,Product 622,Home & Kitchen,Nova,-50.0,Y
+PROD-00623,Product 623,Sports,Pulse,7444.42,Y
+PROD-00624,Product 624,Electronics,Vanguard,851.4,Y
+PROD-00625,Product 625,Beauty,Kinetix,4577.59,Y
+PROD-00626,Product 626,Books,Nova,2654.58,N
+PROD-00627,Product 627,Home & Kitchen,Pulse,4978.72,Y
+PROD-00628,Product 628,Beauty,Aura,19910.55,N
+PROD-00629,Product 629,Apparel,Pulse,7391.52,Y
+PROD-00630,Product 630,Apparel,Aura,18950.29,Y
+PROD-00631,Product 631,Sports,Kinetix,23726.68,Y
+PROD-00632,Product 632,Electronics,Aura,14399.4,Y
+PROD-00633,Product 633,Beauty,Pulse,12186.68,Y
+PROD-00634,Product 634,Sports,Lumina,18778.17,Y
+PROD-00635,Product 635,Beauty,Lumina,2517.54,Y
+PROD-00636,Product 636,Home & Kitchen,Lumina,10762.48,Y
+PROD-00637,Product 637,Books,Apex,12520.73,N
+PROD-00638,Product 638,Beauty,Kinetix,20793.18,Y
+PROD-00639,Product 639,Electronics,Lumina,20374.02,Y
+PROD-00640,Product 640,Apparel,Kinetix,21221.81,Y
+PROD-00641,Product 641,Home & Kitchen,Summit,17477.04,Y
+PROD-00642,Product 642,Books,Vanguard,13310.84,Y
+PROD-00643,Product 643,Sports,Summit,20714.2,Y
+PROD-00644,Product 644,Beauty,Aura,21844.73,Y
+PROD-00645,Product 645,Home & Kitchen,Kinetix,12064.07,Y
+PROD-00646,Product 646,Apparel,Vanguard,24642.98,Y
+PROD-00647,Product 647,Apparel,Summit,21882.97,Y
+PROD-00648,Product 648,Sports,Kinetix,12810.69,Y
+PROD-00649,Product 649,Home & Kitchen,Kinetix,1825.26,N
+PROD-00650,Product 650,Books,Nova,5689.85,Y
+PROD-00651,Product 651,Books,Kinetix,19432.32,Y
+PROD-00652,Product 652,Sports,Nova,2867.74,Y
+PROD-00653,Product 653,Apparel,Lumina,11798.02,Y
+PROD-00654,Product 654,Apparel,Apex,15160.82,Y
+PROD-00655,Product 655,Sports,Nova,21970.84,Y
+PROD-00656,Product 656,Home & Kitchen,Aura,21193.14,Y
+PROD-00657,Product 657,Sports,Aura,19130.52,Y
+PROD-00658,Product 658,Electronics,Summit,10251.59,Y
+PROD-00659,Product 659,Apparel,Pulse,3642.01,Y
+PROD-00660,Product 660,Beauty,Apex,16774.27,Y
+PROD-00661,Product 661,Beauty,Aura,4614.09,Y
+PROD-00662,Product 662,Electronics,Aura,14076.73,Y
+PROD-00663,Product 663,Sports,Aura,24518.89,Y
+PROD-00664,Product 664,Electronics,Pulse,13802.71,Y
+PROD-00665,Product 665,Electronics,Lumina,16174.37,Y
+PROD-00666,Product 666,Beauty,Kinetix,16971.63,Y
+PROD-00667,Product 667,Electronics,Nova,20776.67,Y
+PROD-00668,Product 668,Apparel,Apex,10931.02,Y
+PROD-00669,Product 669,Electronics,Nova,12488.0,Y
+PROD-00670,Product 670,Books,Apex,4481.7,Y
+PROD-00671,Product 671,Electronics,Summit,15405.53,Y
+PROD-00672,Product 672,Apparel,Aura,7464.37,Y
+PROD-00673,Product 673,Apparel,Pulse,12739.86,Y
+PROD-00674,Product 674,Books,Aura,19187.27,Y
+PROD-00675,Product 675,Home & Kitchen,Kinetix,537.49,Y
+PROD-00676,Product 676,Apparel,Kinetix,14141.5,Y
+PROD-00677,Product 677,Home & Kitchen,Pulse,4418.78,Y
+PROD-00678,Product 678,Home & Kitchen,Aura,7056.65,Y
+PROD-00679,Product 679,Home & Kitchen,Aura,-50.0,Y
+PROD-00680,Product 680,Books,Lumina,4319.62,N
+PROD-00681,Product 681,Apparel,Kinetix,24667.07,Y
+PROD-00682,Product 682,Home & Kitchen,Vanguard,24963.22,Y
+PROD-00683,Product 683,Sports,Lumina,18024.21,Y
+PROD-00684,Product 684,Apparel,Pulse,15335.24,Y
+PROD-00685,Product 685,Apparel,Kinetix,19447.47,Y
+PROD-00686,Product 686,Electronics,Lumina,22424.2,Y
+PROD-00687,Product 687,Sports,Kinetix,13030.7,N
+PROD-00688,Product 688,Sports,Apex,978.57,Y
+PROD-00689,Product 689,Sports,Nova,17763.96,Y
+PROD-00690,Product 690,Apparel,Kinetix,24616.6,Y
+PROD-00691,Product 691,Home & Kitchen,Apex,6525.52,Y
+PROD-00692,Product 692,Apparel,Apex,11640.29,N
+PROD-00693,Product 693,Sports,Vanguard,9095.73,Y
+PROD-00694,Product 694,Home & Kitchen,Pulse,9822.64,N
+PROD-00695,Product 695,Home & Kitchen,Nova,18062.86,Y
+PROD-00696,Product 696,Home & Kitchen,Nova,9522.27,Y
+PROD-00697,Product 697,Sports,Vanguard,23532.99,N
+PROD-00698,Product 698,Sports,Aura,19762.5,Y
+PROD-00699,Product 699,Sports,Aura,788.41,Y
+PROD-00700,Product 700,Home & Kitchen,Kinetix,20481.87,Y
+PROD-00701,Product 701,Sports,Lumina,19344.15,Y
+PROD-00702,Product 702,Beauty,Apex,12960.69,Y
+PROD-00703,Product 703,Books,Summit,12470.75,Y
+PROD-00704,Product 704,Sports,Nova,20904.62,Y
+PROD-00705,Product 705,Beauty,Vanguard,10677.15,Y
+PROD-00706,Product 706,Beauty,Vanguard,4070.61,Y
+PROD-00707,Product 707,Apparel,Summit,7891.18,N
+PROD-00708,Product 708,Sports,Vanguard,6703.54,Y
+PROD-00709,Product 709,Home & Kitchen,Lumina,17058.37,Y
+PROD-00710,Product 710,Electronics,Pulse,4553.95,Y
+PROD-00711,Product 711,Home & Kitchen,Kinetix,16154.83,N
+PROD-00712,Product 712,Beauty,Lumina,11702.58,Y
+PROD-00713,Product 713,Beauty,Aura,21007.56,Y
+PROD-00714,Product 714,Sports,Apex,12176.47,Y
+PROD-00715,Product 715,Beauty,Summit,23252.12,Y
+PROD-00716,Product 716,Books,Pulse,22521.68,Y
+PROD-00717,Product 717,Sports,Vanguard,4713.66,Y
+PROD-00718,Product 718,Electronics,Pulse,17185.54,Y
+PROD-00719,Product 719,Apparel,Vanguard,5444.16,Y
+PROD-00720,Product 720,Apparel,Vanguard,20600.28,Y
+PROD-00721,Product 721,Beauty,Lumina,15929.51,Y
+PROD-00722,Product 722,Books,Vanguard,7423.53,Y
+PROD-00723,Product 723,Beauty,Pulse,6303.18,Y
+PROD-00724,Product 724,Home & Kitchen,Summit,10796.48,Y
+PROD-00725,Product 725,Home & Kitchen,Nova,20038.0,Y
+PROD-00726,Product 726,Sports,Aura,19924.42,Y
+PROD-00727,Product 727,Books,Lumina,931.07,Y
+PROD-00728,Product 728,Home & Kitchen,Kinetix,7626.95,Y
+PROD-00729,Product 729,Apparel,Apex,10628.99,Y
+PROD-00730,Product 730,Books,Pulse,14680.99,Y
+PROD-00731,Product 731,Electronics,Apex,3823.22,Y
+PROD-00732,Product 732,Apparel,Aura,8448.55,Y
+PROD-00733,Product 733,Electronics,Vanguard,22151.37,Y
+PROD-00734,Product 734,Electronics,Lumina,11966.03,Y
+PROD-00735,Product 735,Apparel,Nova,18629.17,Y
+PROD-00736,Product 736,Electronics,Kinetix,12170.98,Y
+PROD-00737,Product 737,Electronics,Vanguard,11678.07,Y
+PROD-00738,Product 738,Sports,Lumina,15585.95,Y
+PROD-00739,Product 739,Apparel,Nova,6558.18,Y
+PROD-00740,Product 740,Books,Vanguard,6320.07,Y
+PROD-00741,Product 741,Electronics,Vanguard,24734.91,Y
+PROD-00742,Product 742,Beauty,Lumina,21737.9,Y
+PROD-00743,Product 743,Apparel,Summit,18470.1,Y
+PROD-00744,Product 744,Sports,Kinetix,3514.9,Y
+PROD-00745,Product 745,Books,Aura,852.6,Y
+PROD-00746,Product 746,Sports,Kinetix,4467.77,Y
+PROD-00747,Product 747,Books,Summit,23449.5,Y
+PROD-00748,Product 748,Books,Summit,20425.62,Y
+PROD-00749,Product 749,Sports,Kinetix,13124.59,Y
+PROD-00750,Product 750,Sports,Lumina,24222.64,Y
+PROD-00751,Product 751,Home & Kitchen,Aura,3749.89,Y
+PROD-00752,Product 752,Beauty,Pulse,14022.85,Y
+PROD-00753,Product 753,Beauty,Summit,4662.23,Y
+PROD-00754,Product 754,Sports,Summit,7730.07,Y
+PROD-00755,Product 755,Beauty,Lumina,23509.36,Y
+PROD-00756,Product 756,Electronics,Summit,21720.14,Y
+PROD-00757,Product 757,Books,Lumina,2634.79,N
+PROD-00758,Product 758,Books,Summit,6313.64,Y
+PROD-00759,Product 759,Beauty,Lumina,14903.24,Y
+PROD-00760,Product 760,Electronics,Kinetix,1627.68,Y
+PROD-00761,Product 761,Sports,Lumina,13797.11,Y
+PROD-00762,Product 762,Electronics,Nova,14653.84,Y
+PROD-00763,Product 763,Home & Kitchen,Lumina,7345.08,N
+PROD-00764,Product 764,Sports,Vanguard,7398.76,N
+PROD-00765,Product 765,Apparel,Kinetix,5804.07,N
+PROD-00766,Product 766,Beauty,Pulse,23398.34,Y
+PROD-00767,Product 767,Beauty,Pulse,9782.89,Y
+PROD-00768,Product 768,Electronics,Summit,14673.2,Y
+PROD-00769,Product 769,Apparel,Aura,7609.21,Y
+PROD-00770,Product 770,Electronics,Summit,17596.33,Y
+PROD-00771,Product 771,Sports,Apex,2625.89,Y
+PROD-00772,Product 772,Beauty,Kinetix,1883.87,Y
+PROD-00773,Product 773,Books,Pulse,18632.67,N
+PROD-00774,Product 774,Electronics,Kinetix,18194.03,Y
+PROD-00775,Product 775,Apparel,Vanguard,-50.0,Y
+PROD-00776,Product 776,Electronics,Aura,8940.66,Y
+PROD-00777,Product 777,Home & Kitchen,Aura,23935.79,Y
+PROD-00778,Product 778,Sports,Nova,2697.82,Y
+PROD-00779,Product 779,Electronics,Pulse,4660.36,Y
+PROD-00780,Product 780,Beauty,Summit,10807.96,Y
+PROD-00781,Product 781,Apparel,Kinetix,7124.26,Y
+PROD-00782,Product 782,Books,Lumina,16260.31,Y
+PROD-00783,Product 783,Sports,Pulse,17295.98,Y
+PROD-00784,Product 784,Books,Summit,13207.06,Y
+PROD-00785,Product 785,Home & Kitchen,Nova,15318.81,Y
+PROD-00786,Product 786,Home & Kitchen,Lumina,10892.18,Y
+PROD-00787,Product 787,Home & Kitchen,Kinetix,19033.64,Y
+PROD-00788,Product 788,Apparel,Lumina,1148.25,Y
+PROD-00789,Product 789,Apparel,Pulse,7890.99,Y
+PROD-00790,Product 790,Sports,Vanguard,17142.31,Y
+PROD-00791,Product 791,Beauty,Kinetix,8308.16,Y
+PROD-00792,Product 792,Beauty,Summit,2055.53,Y
+PROD-00793,Product 793,Apparel,Nova,8690.83,N
+PROD-00794,Product 794,Apparel,Aura,17816.22,Y
+PROD-00795,Product 795,Electronics,Summit,3137.42,Y
+PROD-00796,Product 796,Apparel,Pulse,18143.32,N
+PROD-00797,Product 797,Books,Vanguard,19408.85,Y
+PROD-00798,Product 798,Apparel,Nova,15918.99,Y
+PROD-00799,Product 799,Sports,Pulse,6181.43,N
+PROD-00800,Product 800,Electronics,Nova,20151.85,Y
+PROD-00801,Product 801,Home & Kitchen,Vanguard,5439.62,Y
+PROD-00802,Product 802,Apparel,Nova,22654.94,Y
+PROD-00803,Product 803,Home & Kitchen,Pulse,17695.48,Y
+PROD-00804,Product 804,Electronics,Summit,1462.53,Y
+PROD-00805,Product 805,Home & Kitchen,Pulse,20002.25,Y
+PROD-00806,Product 806,Sports,Nova,12710.2,Y
+PROD-00807,Product 807,Beauty,Kinetix,11370.96,Y
+PROD-00808,Product 808,Apparel,Pulse,10570.73,N
+PROD-00809,Product 809,Home & Kitchen,Aura,15205.09,Y
+PROD-00810,Product 810,Sports,Aura,18142.0,Y
+PROD-00811,Product 811,Home & Kitchen,Aura,22409.82,N
+PROD-00812,Product 812,Books,Pulse,6896.33,Y
+PROD-00813,Product 813,Home & Kitchen,Kinetix,15806.33,Y
+PROD-00814,Product 814,Beauty,Kinetix,17189.93,Y
+PROD-00815,Product 815,Books,Lumina,16902.45,Y
+PROD-00816,Product 816,Beauty,Pulse,12375.72,Y
+PROD-00817,Product 817,Sports,Vanguard,9836.46,Y
+PROD-00818,Product 818,Home & Kitchen,Apex,19083.23,Y
+PROD-00819,Product 819,Apparel,Pulse,7570.24,Y
+PROD-00820,Product 820,Electronics,Lumina,5280.52,Y
+PROD-00821,Product 821,Books,Vanguard,13691.15,Y
+PROD-00822,Product 822,Sports,Kinetix,6763.51,N
+PROD-00823,Product 823,Home & Kitchen,Kinetix,927.51,Y
+PROD-00824,Product 824,Electronics,Summit,1384.24,Y
+PROD-00825,Product 825,Sports,Aura,17405.76,Y
+PROD-00826,Product 826,Apparel,Kinetix,24331.33,Y
+PROD-00827,Product 827,Books,Apex,11421.74,N
+PROD-00828,Product 828,Electronics,Nova,3761.82,Y
+PROD-00829,Product 829,Electronics,Nova,20470.27,Y
+PROD-00830,Product 830,Beauty,Kinetix,6609.75,Y
+PROD-00831,Product 831,Sports,Pulse,24891.1,Y
+PROD-00832,Product 832,Electronics,Nova,14125.28,Y
+PROD-00833,Product 833,Electronics,Apex,5892.55,Y
+PROD-00834,Product 834,Home & Kitchen,Pulse,12450.52,Y
+PROD-00835,Product 835,Sports,Pulse,8450.99,Y
+PROD-00836,Product 836,Home & Kitchen,Nova,19508.85,Y
+PROD-00837,Product 837,Beauty,Apex,2734.82,Y
+PROD-00838,Product 838,Books,Kinetix,21439.37,Y
+PROD-00839,Product 839,Books,Kinetix,19206.69,Y
+PROD-00840,Product 840,Apparel,Nova,21547.96,Y
+PROD-00841,Product 841,Sports,Pulse,22385.34,N
+PROD-00842,Product 842,Beauty,Vanguard,5821.47,Y
+PROD-00843,Product 843,Electronics,Pulse,13073.04,Y
+PROD-00844,Product 844,Sports,Apex,21263.06,Y
+PROD-00845,Product 845,Beauty,Lumina,9496.96,N
+PROD-00846,Product 846,Home & Kitchen,Summit,1604.15,Y
+PROD-00847,Product 847,Sports,Lumina,7361.7,Y
+PROD-00848,Product 848,Home & Kitchen,Vanguard,6123.82,Y
+PROD-00849,Product 849,Apparel,Kinetix,21764.56,Y
+PROD-00850,Product 850,Sports,Aura,11649.77,Y
+PROD-00851,Product 851,Apparel,Nova,17120.25,Y
+PROD-00852,Product 852,Sports,Vanguard,24056.77,Y
+PROD-00853,Product 853,Apparel,Kinetix,7549.78,Y
+PROD-00854,Product 854,Home & Kitchen,Kinetix,19053.87,Y
+PROD-00855,Product 855,Sports,Summit,666.83,Y
+PROD-00856,Product 856,Home & Kitchen,Nova,2692.49,Y
+PROD-00857,Product 857,Sports,Summit,4130.44,Y
+PROD-00858,Product 858,Electronics,Lumina,7879.22,Y
+PROD-00859,Product 859,Electronics,Apex,10134.38,Y
+PROD-00860,Product 860,Electronics,Vanguard,11977.7,N
+PROD-00861,Product 861,Apparel,Apex,6208.75,Y
+PROD-00862,Product 862,Electronics,Apex,1748.76,N
+PROD-00863,Product 863,Home & Kitchen,Lumina,16970.32,Y
+PROD-00864,Product 864,Electronics,Nova,689.17,Y
+PROD-00865,Product 865,Sports,Nova,20255.82,Y
+PROD-00866,Product 866,Electronics,Apex,23235.96,Y
+PROD-00867,Product 867,Beauty,Lumina,17788.19,Y
+PROD-00868,Product 868,Beauty,Pulse,14939.42,Y
+PROD-00869,Product 869,Sports,Kinetix,16459.76,Y
+PROD-00870,Product 870,Sports,Vanguard,16340.33,N
+PROD-00871,Product 871,Sports,Summit,23299.46,Y
+PROD-00872,Product 872,Beauty,Lumina,24111.22,N
+PROD-00873,Product 873,Books,Summit,10725.12,Y
+PROD-00874,Product 874,Books,Aura,15465.27,Y
+PROD-00875,Product 875,Home & Kitchen,Nova,20089.9,Y
+PROD-00876,Product 876,Books,Nova,125.85,Y
+PROD-00877,Product 877,Home & Kitchen,Aura,13222.7,Y
+PROD-00878,Product 878,Electronics,Pulse,16356.62,N
+PROD-00879,Product 879,Beauty,Apex,17958.42,Y
+PROD-00880,Product 880,Sports,Nova,9282.86,Y
+PROD-00881,Product 881,Sports,Pulse,7461.55,N
+PROD-00882,Product 882,Apparel,Nova,4635.35,Y
+PROD-00883,Product 883,Sports,Aura,13989.61,Y
+PROD-00884,Product 884,Books,Vanguard,22990.66,Y
+PROD-00885,Product 885,Electronics,Vanguard,22409.86,Y
+PROD-00886,Product 886,Beauty,Apex,9063.15,Y
+PROD-00887,Product 887,Beauty,Aura,6520.59,Y
+PROD-00888,Product 888,Beauty,Nova,19740.97,Y
+PROD-00889,Product 889,Home & Kitchen,Summit,18152.0,Y
+PROD-00890,Product 890,Apparel,Lumina,12682.96,Y
+PROD-00891,Product 891,Electronics,Lumina,9786.85,N
+PROD-00892,Product 892,Sports,Summit,3182.57,Y
+PROD-00893,Product 893,Beauty,Kinetix,19649.95,Y
+PROD-00894,Product 894,Electronics,Lumina,15474.86,Y
+PROD-00895,Product 895,Sports,Summit,9484.35,Y
+PROD-00896,Product 896,Electronics,Vanguard,22977.82,Y
+PROD-00897,Product 897,Sports,Aura,16525.85,Y
+PROD-00898,Product 898,Electronics,Kinetix,23238.05,Y
+PROD-00899,Product 899,Beauty,Summit,11912.87,Y
+PROD-00900,Product 900,Apparel,Vanguard,11419.98,Y
+PROD-00901,Product 901,Home & Kitchen,Nova,23437.26,Y
+PROD-00902,Product 902,Sports,Nova,23998.81,Y
+PROD-00903,Product 903,Beauty,Pulse,24023.11,Y
+PROD-00904,Product 904,Home & Kitchen,Kinetix,20490.55,Y
+PROD-00905,Product 905,Beauty,Aura,11613.91,Y
+PROD-00906,Product 906,Electronics,Apex,5336.45,Y
+PROD-00907,Product 907,Home & Kitchen,Lumina,9647.68,Y
+PROD-00908,Product 908,Beauty,Pulse,23463.61,Y
+PROD-00909,Product 909,Apparel,Pulse,9152.5,Y
+PROD-00910,Product 910,Books,Kinetix,18942.26,Y
+PROD-00911,Product 911,Home & Kitchen,Pulse,23082.81,N
+PROD-00912,Product 912,Home & Kitchen,Aura,24262.76,Y
+PROD-00913,Product 913,Sports,Lumina,23697.09,Y
+PROD-00914,Product 914,Books,Aura,13920.93,Y
+PROD-00915,Product 915,Sports,Aura,12347.81,N
+PROD-00916,Product 916,Books,Vanguard,24692.25,Y
+PROD-00917,Product 917,Beauty,Lumina,5532.66,Y
+PROD-00918,Product 918,Home & Kitchen,Apex,4769.5,Y
+PROD-00919,Product 919,Sports,Vanguard,24083.24,Y
+PROD-00920,Product 920,Books,Lumina,17260.95,Y
+PROD-00921,Product 921,Sports,Pulse,13453.97,Y
+PROD-00922,Product 922,Beauty,Nova,3388.04,Y
+PROD-00923,Product 923,Apparel,Pulse,12879.68,Y
+PROD-00924,Product 924,Apparel,Vanguard,23611.11,Y
+PROD-00925,Product 925,Apparel,Aura,15111.99,Y
+PROD-00926,Product 926,Home & Kitchen,Nova,10175.25,Y
+PROD-00927,Product 927,Home & Kitchen,Pulse,13822.46,Y
+PROD-00928,Product 928,Electronics,Lumina,22165.01,Y
+PROD-00929,Product 929,Beauty,Apex,22829.93,Y
+PROD-00930,Product 930,Beauty,Kinetix,10062.2,Y
+PROD-00931,Product 931,Books,Apex,15240.72,Y
+PROD-00932,Product 932,Apparel,Pulse,7052.15,Y
+PROD-00933,Product 933,Sports,Summit,11332.02,Y
+PROD-00934,Product 934,Apparel,Lumina,5575.08,Y
+PROD-00935,Product 935,Apparel,Vanguard,13333.66,Y
+PROD-00936,Product 936,Beauty,Apex,14498.18,Y
+PROD-00937,Product 937,Beauty,Kinetix,8512.13,Y
+PROD-00938,Product 938,Books,Lumina,6875.75,Y
+PROD-00939,Product 939,Apparel,Aura,3860.54,Y
+PROD-00940,Product 940,Electronics,Apex,3574.64,Y
+PROD-00941,Product 941,Beauty,Aura,17815.38,Y
+PROD-00942,Product 942,Apparel,Pulse,5618.79,Y
+PROD-00943,Product 943,Sports,Pulse,3037.63,N
+PROD-00944,Product 944,Home & Kitchen,Apex,24971.91,Y
+PROD-00945,Product 945,Home & Kitchen,Vanguard,6571.92,Y
+PROD-00946,Product 946,Beauty,Lumina,22411.6,Y
+PROD-00947,Product 947,Books,Apex,15268.73,Y
+PROD-00948,Product 948,Home & Kitchen,Lumina,17905.25,Y
+PROD-00949,Product 949,Home & Kitchen,Aura,14066.88,Y
+PROD-00950,Product 950,Apparel,Aura,4602.2,Y
+PROD-00951,Product 951,Books,Lumina,21191.58,Y
+PROD-00952,Product 952,Books,Nova,20716.52,Y
+PROD-00953,Product 953,Electronics,Lumina,8807.17,N
+PROD-00954,Product 954,Home & Kitchen,Vanguard,-50.0,Y
+PROD-00955,Product 955,Books,Vanguard,13621.7,Y
+PROD-00956,Product 956,Electronics,Pulse,22735.32,Y
+PROD-00957,Product 957,Beauty,Aura,20090.33,Y
+PROD-00958,Product 958,Beauty,Vanguard,1120.79,Y
+PROD-00959,Product 959,Books,Kinetix,21993.97,Y
+PROD-00960,Product 960,Electronics,Apex,24217.3,Y
+PROD-00961,Product 961,Books,Summit,18579.69,Y
+PROD-00962,Product 962,Beauty,Summit,3085.85,Y
+PROD-00963,Product 963,Electronics,Aura,20203.66,Y
+PROD-00964,Product 964,Sports,Aura,16222.48,Y
+PROD-00965,Product 965,Beauty,Summit,8536.78,Y
+PROD-00966,Product 966,Electronics,Lumina,22112.36,Y
+PROD-00967,Product 967,Apparel,Nova,14182.61,Y
+PROD-00968,Product 968,Sports,Pulse,21337.91,Y
+PROD-00969,Product 969,Beauty,Aura,16785.83,N
+PROD-00970,Product 970,Sports,Vanguard,7284.05,Y
+PROD-00971,Product 971,Books,Lumina,24377.97,Y
+PROD-00972,Product 972,Books,Aura,14318.04,Y
+PROD-00973,Product 973,Books,Aura,12967.21,Y
+PROD-00974,Product 974,Books,Nova,10147.39,Y
+PROD-00975,Product 975,Sports,Pulse,3494.97,Y
+PROD-00976,Product 976,Electronics,Summit,17186.7,Y
+PROD-00977,Product 977,Apparel,Pulse,10826.9,N
+PROD-00978,Product 978,Electronics,Kinetix,-50.0,Y
+PROD-00979,Product 979,Sports,Nova,24130.92,Y
+PROD-00980,Product 980,Sports,Nova,19214.26,Y
+PROD-00981,Product 981,Electronics,Vanguard,6138.12,Y
+PROD-00982,Product 982,Electronics,Vanguard,17927.89,Y
+PROD-00983,Product 983,Apparel,Kinetix,608.5,Y
+PROD-00984,Product 984,Apparel,Kinetix,20677.37,Y
+PROD-00985,Product 985,Books,Pulse,12391.1,Y
+PROD-00986,Product 986,Home & Kitchen,Aura,23424.82,Y
+PROD-00987,Product 987,Home & Kitchen,Vanguard,9506.23,Y
+PROD-00988,Product 988,Electronics,Aura,6653.02,Y
+PROD-00989,Product 989,Books,Summit,24876.9,Y
+PROD-00990,Product 990,Sports,Summit,13313.88,Y
+PROD-00991,Product 991,Books,Lumina,21593.25,Y
+PROD-00992,Product 992,Sports,Aura,22785.32,Y
+PROD-00993,Product 993,Beauty,Vanguard,13009.87,N
+PROD-00994,Product 994,Beauty,Apex,11447.28,Y
+PROD-00995,Product 995,Books,Summit,13866.86,Y
+PROD-00996,Product 996,Electronics,Kinetix,21208.71,N
+PROD-00997,Product 997,Home & Kitchen,Aura,24120.04,N
+PROD-00998,Product 998,Home & Kitchen,Lumina,8275.22,Y
+PROD-00999,Product 999,Sports,Vanguard,18491.9,Y
+PROD-01000,Product 1000,Beauty,Apex,7205.82,Y

@@ -1,0 +1,9 @@
+{
+    "batch": "1",
+    "source_records": 100200,
+    "new_records_processed": 0,
+    "invalid_date_records": 400,
+    "duplicate_records": 200,
+    "previous_watermark": "2024-12-31",
+    "updated_watermark": "2024-12-31"
+}

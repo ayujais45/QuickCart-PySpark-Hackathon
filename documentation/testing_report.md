@@ -1,22 +1,23 @@
 # QuickCart – Testing Report
 
 ## 1. Purpose
-This report records environment checks, source-data checks, functional tests, and validation tests for the QuickCart PySpark project.
+
+This report documents environment setup, source-data checks, incremental processing, Parquet storage optimization, and assigned validation tests for the QuickCart PySpark project.
 
 ## 2. Environment and Source Checks
 
-| Test ID | Test | Expected Result | Actual Result | Status |
-|---|---|---|---|---|
-| ENV-01 | Import PySpark and display version | PySpark imports successfully | Version 4.3.0 confirmed | PASS |
-| ENV-02 | Start Spark in local mode | Spark session starts | Spark local-mode startup and `range(5).show()` succeeded | PASS |
-| ENV-03 | Inspect Hadoop client API JAR | Identify bundled Hadoop client version | `hadoop-client-api-3.5.0.jar` found | PASS |
-| SRC-01 | Read orders CSV | Source loads successfully | 100,200 rows loaded | PASS |
-| SRC-02 | Inspect orders schema | Confirm expected fields and types | Nine columns confirmed; `order_date` is string | PASS |
-| STORE-01 | Write a small DataFrame to Parquet | Parquet output is created | Failed: `HADOOP_HOME` and `hadoop.home.dir` are unset | BLOCKED |
+| Test ID | Test | Actual Result | Status |
+|---|---|---|---|
+| ENV-01 | Import PySpark and display version | PySpark 4.3.0 confirmed | PASS |
+| ENV-02 | Start Spark in local mode | Spark session started successfully | PASS |
+| ENV-03 | Inspect Hadoop client API JAR | Hadoop client API 3.5.0 identified | PASS |
+| SRC-01 | Read orders CSV | 100,200 source records loaded | PASS |
+| SRC-02 | Inspect orders schema | Nine expected columns confirmed | PASS |
+| STORE-01 | Write and read Parquet | Successful after configuring HADOOP_HOME and winutils | PASS |
 
 ## 3. Confirmed Orders Schema
 
-| Column | Spark type |
+| Column | Spark Type |
 |---|---|
 | order_id | string |
 | order_date | string |
@@ -28,40 +29,150 @@ This report records environment checks, source-data checks, functional tests, an
 | channel | string |
 | city | string |
 
-## 4. Functional and Minimum Validation Test Plan
+## 4. Incremental Processing – A2
 
-The following tests must be executed after the required source and processed outputs are available.
+The incremental processing implementation uses order_date as an event-time watermark.
 
-| Test ID | Validation | Expected verification | Status |
-|---|---|---|---|
-| VAL-05 | Find orders with multiple payment records | Identify affected orders and explain treatment using `DATA_RULES.md` | PENDING |
-| VAL-06 | Find orders missing payment or delivery records | Identify unmatched order IDs for each relationship | PENDING |
-| VAL-07 | Verify top product/customer rankings | Compare window-function rankings with independent aggregate calculations | PENDING |
-| VAL-08 | Read saved Parquet output | Confirm stored schema and row count match the intended output | BLOCKED – Parquet write issue |
+Since the supplied dataset does not contain a modification timestamp or a separate incoming batch, two simulated batches were created using the cutoff date 2025-01-01.
 
-## 5. Additional Assigned Tests
+- Batch 1: Orders before 2025-01-01.
+- Batch 2: Orders on or after 2025-01-01.
 
-| Test ID | Test | Expected verification | Status |
-|---|---|---|---|
-| A2-01 | Process first simulated date batch | Process eligible records and save checkpoint | PENDING |
-| A2-02 | Process second simulated date batch | Process records beyond the saved watermark | PENDING |
-| A2-03 | Re-run an already processed batch | No duplicate processing; checkpoint remains consistent | PENDING |
-| T02-01 | Inspect number and size of output files | Establish baseline small-file condition | PENDING |
-| T02-02 | Consolidate output partitions/files | Confirm reduced file count and unchanged row count | PENDING |
+### Results
 
-## 6. Current Blocker
-A minimal Spark DataFrame write to Parquet fails on Windows with:
-`HADOOP_HOME and hadoop.home.dir are unset`.
+| Metric | Batch 1 | Batch 2 |
+|---|---:|---:|
+| Records processed | 49,741 | 49,859 |
+| Updated watermark | 2024-12-31 | 2025-12-30 |
+| Parquet output | Created | Created |
+| Checkpoint | Saved | Saved |
 
-The current environment has PySpark 4.3.0 and Hadoop client API JAR 3.5.0. Spark session startup and CSV reading work, but Parquet write functionality is not yet verified. Do not mark storage-dependent tests as passed until the write succeeds.
+Additional source-level checks:
+- Invalid date records: 400
+- Duplicate records identified: 200
+- Total valid unique records processed: 99,600
 
-## 7. Test Evidence to Capture
-- Spark startup and version output.
-- Orders CSV row count and schema output.
-- Successful Parquet write test after the Windows configuration is fixed.
-- Batch 1 and Batch 2 incremental-processing summaries.
-- Small-file baseline and optimized file counts.
-- Output from validation checks 5–8.
+Separate checkpoint files were maintained for the two simulated batches. Re-running Batch 1 with its existing checkpoint returned zero new records and left the existing output unchanged.
 
-## 8. Final Test Summary
-Environment startup and source-read checks have passed. Parquet writing is blocked by the current Windows Hadoop configuration. Incremental processing, small-file optimization, and the four assigned validation checks remain pending until implementation and execution are complete. Update this report with actual measured results before final submission.
+**Implementation limitation:** This is a date-based incremental simulation, not true CDC. Late-arriving records with older event dates are not captured by the watermark approach.
+
+Status: PASS for the supplied dataset and simulated batches.
+
+## 5. Small File Optimization – T02
+
+The optimization implementation used PySpark `coalesce(4)` to reduce the number of Parquet output files.
+
+### Before and After Comparison
+
+| Metric | Before | After |
+|---|---:|---:|
+| Batch 1 Parquet files | 200 | 4 |
+| Batch 2 Parquet files | 200 | 4 |
+| Total Parquet files | 400 | 8 |
+| Batch 1 records | 49,741 | 49,741 |
+| Batch 2 records | 49,859 | 49,859 |
+
+**Result:** Parquet file count reduced by 98%, with all records preserved.
+
+Status: PASS.
+
+## 6. Assigned Validation Tests
+
+### VAL-05 – Multiple Payment Records
+
+- Total payment records inspected: 95,000.
+- Orders with multiple payment records: 1.
+- Identified order: ORD-9999999.
+- Payment records for this order: 120.
+- Unique payment IDs: 120.
+- Total recorded payment amount: 4,741,302.59.
+- Repeated payment IDs: 0.
+- Payment statuses: FAILED, CAPTURED, PENDING, REFUNDED.
+
+**Expected treatment:** Preserve payment records for reconciliation. Distinguish successful, failed, pending, and refunded transactions before calculating collected revenue. Do not automatically delete multiple payment records.
+
+Status: PASS.
+
+### VAL-06 – Missing Payment and Delivery Records
+
+| Check | Result |
+|---|---:|
+| Distinct orders | 99,920 |
+| Orders missing payment records | 5,117 |
+| Orders missing delivery records | 8,091 |
+
+Missing records were identified using Spark left anti joins on order_id. Separate reconciliation reports were generated for missing payments and missing deliveries.
+
+**Expected treatment:** Flag unmatched orders for investigation rather than silently removing them.
+
+Status: PASS.
+
+### VAL-07 – Ranking Verification
+
+Top 10 product and customer rankings were independently calculated using the Spark DataFrame API and Spark SQL.
+
+| Verification | Result |
+|---|---|
+| Top 10 product rankings | Match: True |
+| Top 10 customer rankings | Match: True |
+| Overall validation | PASS |
+
+Top results:
+- Top product: PROD-00224 – 545 units.
+- Top customer: CUST-999999 – 324 units.
+
+Both aggregation approaches produced matching rankings.
+
+Status: PASS.
+
+### VAL-08 – Parquet Schema and Row Count Verification
+
+Saved optimized Parquet datasets were read back using Spark.
+
+| Dataset | Expected Rows | Actual Rows | Status |
+|---|---:|---:|---|
+| Batch 1 | 49,741 | 49,741 | PASS |
+| Batch 2 | 49,859 | 49,859 | PASS |
+
+Both schemas were successfully inspected. Each dataset contains the expected ten columns, including the parsed order date field.
+
+Status: PASS.
+
+## 7. Generated Test Evidence
+
+The following screenshots should be included in the project evidence folder:
+
+1. A2_Batch1_Parquet_Verification.png
+2. A2_Batch2.png
+3. A2_Watermark_Checkpoints.png
+4. T02_Before_Optimization.png
+5. T02_After_Optimization.png
+6. Validation_5_Multiple_Payments.png
+7. Validation_6_Missing_Records.png
+8. Validation_7_Ranking_Verification.png
+9. Validation_8_Parquet_Verification.png
+
+## 8. Generated Reports
+
+- reports/incremental/
+- reports/validation/multiple_payment_orders/
+- reports/validation/orders_missing_payments/
+- reports/validation/orders_missing_deliveries/
+- reports/validation/top_10_products/
+- reports/validation/top_10_customers/
+
+## 9. Final Test Summary
+
+| Area | Result |
+|---|---|
+| Environment and Spark setup | PASS |
+| CSV source reading | PASS |
+| Parquet storage configuration | PASS |
+| Incremental processing | PASS |
+| Small file optimization | PASS |
+| Multiple payment validation | PASS |
+| Missing payment and delivery validation | PASS |
+| Ranking verification | PASS |
+| Parquet schema and row count verification | PASS |
+
+**Overall Result:** All assigned implementation and validation tasks were executed successfully against the supplied QuickCart dataset. The incremental processing approach uses simulated date-based batches and has the limitations documented above.
